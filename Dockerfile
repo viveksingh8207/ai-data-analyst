@@ -16,4 +16,4 @@ RUN mkdir -p uploads outputs
 EXPOSE 8000 8501
 
 # Default: run FastAPI
-CMD ["streamlit", "run", "app.py", "--server.port", "10000", "--server.address", "0.0.0.0"]
+CMD ["streamlit", "run", "frontend/app.py", "--server.port", "10000", "--server.address", "0.0.0.0"]
